@@ -67,8 +67,8 @@ end
 --   default value comes from `M.dir_filters`.
 -- @name init
 function M.init(dir, filter)
-  dir = dir or ui.dialogs.fileselect{
-    title = 'Open Directory', select_only_directories = true
+  dir = dir or ui.dialogs.open{
+    title = 'Open Directory', only_dirs = true
   }
   if not dir then return end
   if not filter then filter = M.dir_filters[dir] end
