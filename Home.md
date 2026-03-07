@@ -6,11 +6,7 @@ optimized for speed and minimalism over years, Textadept is an ideal editor for
 programmers who want endless extensibility without sacrificing speed and disk
 space, and without succumbing to code bloat and a superabundance of features.
 
-**Note: Textadept 11 has recently been released, which has many API and
-configuration changes compared to 10.8. See the
-[migration guide](https://orbitalquark.github.io/textadept/manual.html#migrating-from-textadept-10-to-11)
-for more information on those changes. Wiki content should be up to date, but
-content in external links may not be.**
+See the project page for more information: https://orbitalquark.github.io/textadept/
 
 ---
 [Wiki Editing Tips](EditingTips)
@@ -22,88 +18,96 @@ Search for 'textadept' on GitLab: https://gitlab.com/search?search=textadept
 
 Textadept topic on GitHub: https://github.com/topics/textadept
 
-## Language Modules
+---
 
-Official modules for HTML, CSS, Ruby, Python, ReST, and YAML are available as a
-[zipped release](https://orbitalquark.github.io/textadept/changelog.html) and in
-[various repositories](https://github.com/orbitalquark).
+* **Content Indicators:**
+  * 🟢 **active** - has received updates recently
+  * 🟡 **semi-active** - has received updates some time ago
+  * 🟠 **unmaintained** - has not received updates in a long time
+  * 🔴 **dead** - no longer available
 
-* D (https://github.com/Hackerpilot/textadept-d) -- works with
-  [Dscanner](https://github.com/Hackerpilot/Dscanner/) program to provide
-  autocomplete for D code.
-* Markdown (https://github.com/rgieseke/ta-markdown)
-* [Lisp](https://repo.or.cz/ta-parkour.git) -- Structured editing for Lisps
-* [Javascript](https://github.com/AlexanderMisel/ta-javascript) -- A module for
-  Javascript.
+# Modules
 
-**The following may not be compatible with Textadept 11 yet**
+## Official
 
-* [CoffeeScript](http://rgieseke.github.com/ta-coffeescript) _dead link_
-* [Python](https://bitbucket.org/SirAlaran/ta-python/) -- Helps automate
-  indentation in Python code. _dead link_
-* [LaTeX](https://bitbucket.org/SirAlaran/ta-latex/) -- Snippets for LaTeX
-  markup. _dead link_
-* [ConTeXt/LaTeX](https://github.com/stephengaito/ta-context-latex)
-* [XML](https://bitbucket.org/SirAlaran/ta-xml/) -- Closes XML tags as you type
-  them. Can automatically close tags at the cursor position. Contains several
-  XSLT snippets. _dead link_
-* [Hypertext add-on](https://bitbucket.org/SirAlaran/ta-hypertext/) -- Several
-  of the above XML module's features, plus a limited implementation of the Zen
-  Coding abbreviation engine. Requires the official Hypertext module. _dead link_
-* [Moonscript](https://bitbucket.org/a_baez/ta-moonscript) -- And another one by
-  the [creator of the language](https://github.com/leafo/moonscript-textadept). _dead link_
-* [Toml](https://bitbucket.org/a_baez/ta-toml) -- A small module with snippets. _dead link_
-* [Rust](https://bitbucket.org/a_baez/ta-rust) -- This thing has everything you
-  could think of for working with the Rust language. _dead link_
-* [YANG](yang-support) -- A module for YANG.
-
-## Modules
-
-* Textredux (https://github.com/rgieseke/textredux) -- Offers a set of text
-  based replacement interfaces for core Textadept functionality, including a
-  powerful file browser, buffer list, etc.
-* textadept-vi (https://github.com/jugglerchris/textadept-vi)
-  Some customisation for textadept to make it feel a bit like vim.
-* [Lua REPL](https://github.com/orbitalquark/textadept-lua-repl) -- A Lua REPL
-  using Textadept's Lua State.
-* [ctags](https://github.com/orbitalquark/textadept-ctags) -- A module for
+* 🟢 [ctags](https://github.com/orbitalquark/textadept-ctags) -- A module for
   autoloading ctags, jumping between them, and autocompleting from them.
-* [Spell Checking](https://github.com/orbitalquark/textadept-spellcheck) -- A
+* 🟢 [Spell Checking](https://github.com/orbitalquark/textadept-spellcheck) -- A
   module for spell checking.
-* [File diffing](https://github.com/orbitalquark/textadept-file-diff) -- A
+* 🟢 [File diffing](https://github.com/orbitalquark/textadept-file-diff) -- A
   module for visualizing and merging the differences between two files.
-* [Export](https://github.com/orbitalquark/textadept-export) -- A module for
+* 🟢 [Export](https://github.com/orbitalquark/textadept-export) -- A module for
   exporting buffers to various formats like HTML for printing.
-* [LSP](https://github.com/orbitalquark/textadept-lsp) client module that
+* 🟢 [LSP](https://github.com/orbitalquark/textadept-lsp) client module that
   communicates over the
   [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
-  with language servers in order to provide autocompletion, callips, go to
+  with language servers in order to provide autocompletion, calltips, go to
   definition, etc. Sample language server configurations [are here](LSP-Configurations).
-* [File browser](ta-filebrowser) -- A simple split-view file browser pane.
-* [Elastic Tabstops](https://github.com/joshuakraemer/textadept-elastic-tabstops) -- An implementation of Nick Gravgaard’s
-  Elastic Tabstops mechanism.
-* [textadept-hydra](https://github.com/mhwombat/textadept-hydra) -- Modeled on the emacs hydra plugin. 
-  Allows you to define key maps for related commands, with the ability to easily repeat commands by using a single keystroke.
-* [Analyzer](https://github.com/david-von-tamar/textadept-analyzer) -- A static analysis framework for Textadept.
+* 🟢 [Lua REPL](https://github.com/orbitalquark/textadept-lua-repl) -- A Lua REPL
+  using Textadept's Lua State.
+* [Macro](macro) -- A simple module for recording and replaying of keyboard
+  macros. **Macros are now officially part of Textadept.**
+* ❔ [File browser](ta-filebrowser) -- A simple split-view file browser pane.
+* ❔ [Comments](ta-comments)
+
+## Custom
+
+* 🟢 [Analyzer](https://github.com/david-von-tamar/textadept-analyzer) -- A static analysis framework for Textadept.
   Currently, the module integrates [luacheck](https://github.com/mpeterv/luacheck) and shows annotations and indicators (squiggle markers) for errors and warnings within the code editor.
-
-**The following may not be compatible with Textadept 11 yet**
-
-* [Comments](ta-comments)
-* [Hastebin](https://bitbucket.org/a_baez/ta-hastebin) -- A
-  [hastebin](http://hastebin.com/) client module for Textadept. _dead link_
-* [Lapis](https://bitbucket.org/a_baez/ta-lapis) -- A module to work with the
-  [lapis](http://leafo.net/lapis/) web framework. _dead link_
-* [Love](https://bitbucket.org/a_baez/ta-love) -- A module to work with the
-  [LÖVE](http://love2d.org/) game engine. _dead link_
-* [Linux](https://bitbucket.org/a_baez/ta-linux) -- A linux kernel development
+* 🟢 Textredux (Fork) (https://github.com/snoopy/textredux) -- Contains various fixes and features
+* 🟡 Textredux (https://github.com/rgieseke/textredux) -- Offers a set of text
+  based replacement interfaces for core Textadept functionality, including a
+  powerful file browser, buffer list, etc.
+* 🟡 [textadept-hydra](https://github.com/mhwombat/textadept-hydra) -- Modeled on the emacs hydra plugin. 
+  Allows you to define key maps for related commands, with the ability to easily repeat commands by using a single keystroke.
+* 🟠 textadept-vi (https://github.com/jugglerchris/textadept-vi)
+  Some customisation for textadept to make it feel a bit like vim.
+* 🟠 [Elastic Tabstops](https://github.com/joshuakraemer/textadept-elastic-tabstops) -- An implementation of Nick Gravgaard’s
+  Elastic Tabstops mechanism.
+* 🔴 [Hastebin](https://bitbucket.org/a_baez/ta-hastebin) -- A
+  [hastebin](http://hastebin.com/) client module for Textadept. 
+* 🔴 [Lapis](https://bitbucket.org/a_baez/ta-lapis) -- A module to work with the
+  [lapis](http://leafo.net/lapis/) web framework. 
+* 🔴 [Love](https://bitbucket.org/a_baez/ta-love) -- A module to work with the
+  [LÖVE](http://love2d.org/) game engine. 
+* 🔴 [Linux](https://bitbucket.org/a_baez/ta-linux) -- A linux kernel development
   module. Pretty simple, but works and makes life easier when working on those
   kernel modules or other kernel business. _dead link_
-* [Macro](macro) -- A simple module for recording and replaying of keyboard
-  macros.
-* [Relative line numbers](https://github.com/rufusroflpunch/textadept-relative) --
+* 🔴 [Relative line numbers](https://github.com/rufusroflpunch/textadept-relative) --
   Module to display relative line numbers. Especially useful alongside vim-like
   modules.
+
+### Language Modules
+
+Official modules for HTML, CSS, Ruby, Python, ReST, and YAML have been deprecated in favor of https://github.com/orbitalquark/textadept-lsp. They are still available as archived versions: https://github.com/orbitalquark?tab=repositories&q=module&type=&language=&sort=
+
+
+* 🟡 [Lisp](https://repo.or.cz/ta-parkour.git) -- Structured editing for Lisps
+
+* 🟠 D (https://github.com/Hackerpilot/textadept-d) -- works with
+  [Dscanner](https://github.com/Hackerpilot/Dscanner/) program to provide
+  autocomplete for D code.
+* 🟠 Markdown (https://github.com/rgieseke/ta-markdown)
+* 🟠 [Javascript](https://github.com/AlexanderMisel/ta-javascript) -- A module for
+  Javascript.
+* 🟠 [YANG](yang-support) -- A module for YANG.
+* 🟠 Moonscript [by the creator of the language](https://github.com/leafo/moonscript-textadept). 
+* 🔴 [ConTeXt/LaTeX](https://github.com/stephengaito/ta-context-latex)
+* 🔴 [CoffeeScript](http://rgieseke.github.com/ta-coffeescript) 
+* 🔴 [Python](https://bitbucket.org/SirAlaran/ta-python/) -- Helps automate
+  indentation in Python code. 
+* 🔴 [LaTeX](https://bitbucket.org/SirAlaran/ta-latex/) -- Snippets for LaTeX
+  markup. 
+* 🔴 [XML](https://bitbucket.org/SirAlaran/ta-xml/) -- Closes XML tags as you type
+  them. Can automatically close tags at the cursor position. Contains several
+  XSLT snippets. 
+* 🔴 [Hypertext add-on](https://bitbucket.org/SirAlaran/ta-hypertext/) -- Several
+  of the above XML module's features, plus a limited implementation of the Zen
+  Coding abbreviation engine. Requires the official Hypertext module. 
+* 🔴 [Moonscript](https://bitbucket.org/a_baez/ta-moonscript) 
+* 🔴 [Toml](https://bitbucket.org/a_baez/ta-toml) -- A small module with snippets.
+* 🔴 [Rust](https://bitbucket.org/a_baez/ta-rust) -- This thing has everything you
+  could think of for working with the Rust language. 
 
 ## Functions
 
