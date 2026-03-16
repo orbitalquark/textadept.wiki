@@ -45,6 +45,14 @@ Textadept topic on GitHub: https://github.com/topics/textadept
   definition, etc. Sample language server configurations [are here](LSP-Configurations).
 * 🟢 [Lua REPL](https://github.com/orbitalquark/textadept-lua-repl) -- A Lua REPL
   using Textadept's Lua State.
+* 🟢 [Update Notifier](https://github.com/orbitalquark/textadept-update-notifier) -- Checks for application updates and notifies when one is available.
+* 🟢 [Scratch Buffers](https://github.com/orbitalquark/textadept-scratch) -- Treat untitled, unsaved, and typed buffers as scratch buffers.
+* 🟢 [Open File Mode](https://github.com/orbitalquark/textadept-open-file-mode) -- A Textadept module that extends the editor's ui.command_entry with a mode that can open files relative to the current file or directory.
+* 🟢 [Textadept Export](https://github.com/orbitalquark/textadept-export) -- Textadept module for outputting source files into various formats like HTML.
+* 🟢 [LLM](https://github.com/orbitalquark/textadept-llm) -- Chat with Large Language Models (LLMs a.k.a. AI) using Textadept.
+* 🟢 [Format](https://github.com/orbitalquark/textadept-format) -- Format/reformat paragraph and code.
+* 🟢 [Debugger](https://github.com/orbitalquark/textadept-debugger) -- Language debugging support for Textadept.
+
 * [Macro](macro) -- A simple module for recording and replaying of keyboard
   macros. **Macros are now officially part of Textadept.**
 * ❔ [File browser](ta-filebrowser) -- A simple split-view file browser pane.
